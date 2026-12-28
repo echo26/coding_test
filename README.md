@@ -32,11 +32,12 @@ Coding test preparation in Java: a one-year plan for DSA and Java, about 5 hours
 ### Repo layout
 
 ```text
-dsa/sliding_window/LC0424.java   # one file per problem, grouped by pattern
-java/q1_core/MyHashMap.java      # Java implementations, grouped by quarter
+dsa/<topic>/LC0424.java          # one file per problem, one folder per topic
 review.csv                       # problem, grade, next review date
 weekly.md                        # weekly retrospective, 5 lines
 ```
+
+Start each file with its folder name as the package, such as `package sliding_window;`. Run it with `java dsa/sliding_window/LC0424.java`.
 
 ## Weekly routine
 
